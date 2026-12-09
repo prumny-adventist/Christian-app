@@ -1,0 +1,27 @@
+# Sub-repositories (tracked in their own GitHub repos)
+/christian_front_end/
+/christian_back_end/
+
+# Large downloaded media & release binaries
+/books/
+/Doc/apk/
+
+# Pre-built Bible SQLite (already committed in christian_front_end/assets/bible/bible.sqlite)
+/bible/bible.sqlite
+/bible/__pycache__/
+
+# Secrets & database backups (never commit live DB dumps or credentials)
+.env
+.env.*
+/secrets/
+*.sql
+!/bible/schema.sql
+*.sql.gz
+*.sqlite
+*.db
+
+# OS / editor noise
+.DS_Store
+**/.DS_Store
+__pycache__/
+*.pyc
